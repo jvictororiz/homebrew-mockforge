@@ -1,9 +1,9 @@
 cask "mockforge" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.8.0"
-  sha256 arm:   "086b776eb0b2f71c29ff06ac7eec7dfec8f0fb28993ab0f11c22e4ddc16bec9c",
-         intel: "66c64a8b0db6d0a412d1ed9b21b2ef10c5102e3db5e433c78a4bfa4891656461"
+  version "0.8.1"
+  sha256 arm:   "4d03e4d6bdbde5161406afaf6589630ff717a1aeef72f05e2767e703b974b20a",
+         intel: "2a2e94d91df10ddb8c62f5361f20ce7a9ca1bbc092ce0bca2b2a10814a185de2"
 
   url "https://github.com/jvictororiz/Mock-Forge/releases/download/v#{version}/MockForge-mac-#{arch}.dmg"
   name "MockForge"
